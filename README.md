@@ -26,27 +26,6 @@ Right now: multi-tenant systems with **NestJS**, **Prisma** and **PostgreSQL**.
 <code>TypeScript</code> <code>Node.js</code> <code>Vercel</code>
 
 </td>
-<td width="50%" valign="top">
-
-**[Your Project](https://github.com/codenoirtech)**<br/>
-<sub>One line on what it does and who it's for.</sub><br/><br/>
-<code>Stack</code> <code>Here</code>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Your Project](https://github.com/codenoirtech)**<br/>
-<sub>One line on what it does and who it's for.</sub><br/><br/>
-<code>Stack</code> <code>Here</code>
-
-</td>
-<td width="50%" valign="top">
-
-**[Your Project](https://github.com/codenoirtech)**<br/>
-<sub>One line on what it does and who it's for.</sub><br/><br/>
-<code>Stack</code> <code>Here</code>
 
 </td>
 </tr>
